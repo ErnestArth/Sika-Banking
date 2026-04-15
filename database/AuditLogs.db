@@ -1,0 +1,8 @@
+CREATE TABLE AuditLogs (
+    LogID INT AUTO_INCREMENT PRIMARY KEY,
+    UserID INT,
+    ActionPerformed VARCHAR(255),
+    ActionDate DATETIME,
+    Description TEXT,
+    FOREIGN KEY (UserID) REFERENCES Users(UserID)
+);

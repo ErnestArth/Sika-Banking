@@ -1,0 +1,6 @@
+CREATE TABLE AccountTypes (
+    AccountTypeID INT AUTO_INCREMENT PRIMARY KEY,
+    AccountTypeName VARCHAR(50),
+    MinimumBalance DECIMAL(15,2),
+    InterestRate DECIMAL(5,2)
+);

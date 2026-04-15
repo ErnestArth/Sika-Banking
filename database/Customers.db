@@ -1,0 +1,12 @@
+CREATE TABLE Customers (
+    CustomerID INT AUTO_INCREMENT PRIMARY KEY,
+    FirstName VARCHAR(100),
+    LastName VARCHAR(100),
+    DateOfBirth DATE,
+    Gender VARCHAR(10),
+    PhoneNumber VARCHAR(20),
+    Email VARCHAR(100),
+    Address TEXT,
+    NationalID VARCHAR(50),
+    DateRegistered DATE
+);

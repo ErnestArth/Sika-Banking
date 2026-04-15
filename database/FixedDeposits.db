@@ -1,0 +1,9 @@
+CREATE TABLE FixedDeposits (
+    FixedDepositID INT AUTO_INCREMENT PRIMARY KEY,
+    AccountID INT,
+    DepositAmount DECIMAL(15,2),
+    InterestRate DECIMAL(5,2),
+    StartDate DATE,
+    MaturityDate DATE,
+    FOREIGN KEY (AccountID) REFERENCES Accounts(AccountID)
+);

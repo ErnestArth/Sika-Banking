@@ -1,0 +1,6 @@
+CREATE TABLE LoanTypes (
+    LoanTypeID INT AUTO_INCREMENT PRIMARY KEY,
+    LoanTypeName VARCHAR(50),
+    InterestRate DECIMAL(5,2),
+    MaxLoanAmount DECIMAL(15,2)
+);

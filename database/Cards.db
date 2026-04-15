@@ -1,0 +1,9 @@
+CREATE TABLE Cards (
+    CardID INT AUTO_INCREMENT PRIMARY KEY,
+    AccountID INT,
+    CardNumber VARCHAR(20),
+    CardType VARCHAR(20),
+    ExpiryDate DATE,
+    CardStatus VARCHAR(20),
+    FOREIGN KEY (AccountID) REFERENCES Accounts(AccountID)
+);

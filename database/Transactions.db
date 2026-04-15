@@ -1,0 +1,12 @@
+CREATE TABLE Transactions (
+    TransactionID INT AUTO_INCREMENT PRIMARY KEY,
+    AccountID INT,
+    TransactionTypeID INT,
+    Amount DECIMAL(15,2),
+    TransactionDate DATETIME,
+    Description TEXT,
+    PerformedBy INT,
+    FOREIGN KEY (AccountID) REFERENCES Accounts(AccountID),
+    FOREIGN KEY (TransactionTypeID) REFERENCES TransactionTypes(TransactionTypeID),
+    FOREIGN KEY (PerformedBy) REFERENCES Users(UserID)
+);

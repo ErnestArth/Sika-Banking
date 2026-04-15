@@ -1,0 +1,13 @@
+CREATE TABLE Accounts (
+    AccountID INT AUTO_INCREMENT PRIMARY KEY,
+    CustomerID INT,
+    AccountNumber VARCHAR(20) UNIQUE,
+    AccountTypeID INT,
+    BranchID INT,
+    Balance DECIMAL(15,2),
+    DateOpened DATE,
+    AccountStatus VARCHAR(20),
+    FOREIGN KEY (CustomerID) REFERENCES Customers(CustomerID),
+    FOREIGN KEY (AccountTypeID) REFERENCES AccountTypes(AccountTypeID),
+    FOREIGN KEY (BranchID) REFERENCES Branches(BranchID)
+);

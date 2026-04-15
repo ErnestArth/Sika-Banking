@@ -1,0 +1,12 @@
+CREATE TABLE Loans (
+    LoanID INT AUTO_INCREMENT PRIMARY KEY,
+    CustomerID INT,
+    LoanTypeID INT,
+    LoanAmount DECIMAL(15,2),
+    InterestRate DECIMAL(5,2),
+    LoanStartDate DATE,
+    LoanEndDate DATE,
+    LoanStatus VARCHAR(20),
+    FOREIGN KEY (CustomerID) REFERENCES Customers(CustomerID),
+    FOREIGN KEY (LoanTypeID) REFERENCES LoanTypes(LoanTypeID)
+);

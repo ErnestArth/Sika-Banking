@@ -1,0 +1,8 @@
+CREATE TABLE LoanRepayments (
+    RepaymentID INT AUTO_INCREMENT PRIMARY KEY,
+    LoanID INT,
+    PaymentDate DATE,
+    AmountPaid DECIMAL(15,2),
+    RemainingBalance DECIMAL(15,2),
+    FOREIGN KEY (LoanID) REFERENCES Loans(LoanID)
+);

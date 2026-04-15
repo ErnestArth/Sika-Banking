@@ -1,0 +1,4 @@
+CREATE TABLE TransactionTypes (
+    TransactionTypeID INT AUTO_INCREMENT PRIMARY KEY,
+    TransactionTypeName VARCHAR(50)
+);

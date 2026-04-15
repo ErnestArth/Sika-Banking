@@ -1,0 +1,8 @@
+CREATE TABLE Branches (
+    BranchID INT AUTO_INCREMENT PRIMARY KEY,
+    BranchName VARCHAR(100),
+    BranchAddress TEXT,
+    BranchPhone VARCHAR(20),
+    ManagerID INT,
+    FOREIGN KEY (ManagerID) REFERENCES Employees(EmployeeID)
+);
